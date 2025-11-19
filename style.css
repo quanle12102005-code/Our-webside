@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 50px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 100px;
+}
+
+nav a {
+    padding: 10px 20px;
+    margin: 0 14px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    color: #ff7d61;
+    /* đổi màu chữ khi hover */
+    background-color: #eee6e6;
+}
+
+/* line underline hiệu ứng từ giữa ra hai bên */
+nav a::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background-color: #ff7d61;
+    transition: width 0.3s ease, left 0.3s ease;
+}
+
+nav a:hover::after {
+    width: 100%;
+    left: 0;
+}
+
+.auth {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.login {
+    padding: 10px 20px;
+    color: #333;
+    text-decoration: none;
+}
+
+.login:hover {
+    color: #ff7d61;
+    /* đổi màu chữ khi hover */
+    background-color: #eee6e6;
+}
+
+.login::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background-color: #ff7d61;
+    transition: width 0.3s ease, left 0.3s ease;
+}
+
+.register {
+    background-color: #f8b38c;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 50px;
+    background: #fff5ef;
+}
+
+.mom-img {
+    border-radius: 8px;
+    width: 400px;
+    height: 500px;
+}
+
+.phone-img {
+    width: 350px;
+}
+
+.center {
+    max-width: 500px;
+    text-align: center;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.search-box input {
+    width: 90%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+}
+
+.search-box button {
+    background: none;
+    border: none;
+    margin-left: -35px;
+    cursor: pointer;
+}
+
+.services {
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 0;
+}
+
+.card {
+    background: white;
+    padding: 18px 14px;
+    width: 135px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.08);
+}
+
+.card img {
+    width: 55px;
+    margin-bottom: 10px;
+}
+
+.rating {
+    margin: 10px 0;
+    font-size: 20px;
+    color: #ff7d61;
+}
+
+.store-btns img {
+    width: 160px;
+    margin: 12px;
+}
+
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .mom-img,
+    .phone-img {
+       .right {
+  position: relative; 
+}
+
+.phone-img {
+  position: absolute;
+  right: -40px;      /* chỉnh vị trí theo ý bạn */
+  top: 40px;
+  width: 420px;      /* tăng kích thước */
+  transform: rotate(5deg);
+  transition: transform 0.3s ease;
+}
+
+.phone-img:hover {
+  transform: scale(1.05) rotate(5deg); /* hiệu ứng hover phóng nhẹ */
+}
